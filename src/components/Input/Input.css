@@ -1,0 +1,22 @@
+.Input {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Input input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px 10px;
+    outline: none;
+    background: none;
+    color: #adadad;
+    border: 1px solid #505050;
+    border-radius: 5px;
+}
+
+.Input p {
+    display: flex;
+}

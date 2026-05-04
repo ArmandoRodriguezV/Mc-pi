@@ -1,0 +1,46 @@
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.App button {
+    width: 100%;
+    border: none;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+    background: #ffaa75;
+    transition: .3s;
+}
+
+.App button:hover {
+    background: #a2460d;
+}
+
+.App .Download {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    p {
+        font-size: 15px;
+    }
+}
+
+.App canvas {
+    width: 50%;
+    height: 80%;
+}
+
+.App .Params {
+    height: calc(80% - 40px);
+    width: 20%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
